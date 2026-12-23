@@ -1,0 +1,4 @@
+{"time_utc": "2026-12-23T23:02:53+00:00", "product": "mvtec/bottle", "threshold": 0.5569, "model_bank_sha256_16": "4bc642ab0161653a", "rule": "escape <= 5% on calibration half", "changed_by": "anomaly.report (automated run)"}
+{"time_utc": "2026-12-23T23:05:04+00:00", "product": "mvtec/capsule", "threshold": 0.3515, "model_bank_sha256_16": "a5a6318ba8845a95", "rule": "escape <= 5% on calibration half", "changed_by": "anomaly.report (automated run)"}
+{"time_utc": "2026-12-23T23:07:28+00:00", "product": "mvtec/pill", "threshold": 0.4445, "model_bank_sha256_16": "b8496696a1a05877", "rule": "escape <= 5% on calibration half", "changed_by": "anomaly.report (automated run)"}
+{"time_utc": "2026-12-23T23:11:09+00:00", "product": "visa/capsules", "threshold": 0.5651, "model_bank_sha256_16": "39bcb70a9b38df7c", "rule": "escape <= 5% on calibration half", "changed_by": "anomaly.report (automated run)"}

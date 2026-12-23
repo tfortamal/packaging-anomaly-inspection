@@ -1,0 +1,102 @@
+[
+  {
+    "product": "mvtec/bottle",
+    "train_images": 209,
+    "test_good": 20,
+    "test_defect": 63,
+    "fit_seconds": 108.8556718826294,
+    "bank": 20000,
+    "image_auroc": 1.0,
+    "pixel_auroc": 0.9861202798683611,
+    "threshold": 0.5569078326225281,
+    "escape": 0.03125,
+    "false_reject": 0.0,
+    "robustness": {
+      "no change": 0.0,
+      "10% darker": 0.0,
+      "20% darker": 0.0,
+      "20% brighter": 0.0,
+      "slight blur": 0.0,
+      "strong blur": 1.0,
+      "rotated 5 degrees": 0.0
+    },
+    "light_extra_false_reject": 0.0,
+    "latency_ms": 63.335687620565295,
+    "model_hash": "4bc642ab0161653a"
+  },
+  {
+    "product": "mvtec/capsule",
+    "train_images": 219,
+    "test_good": 23,
+    "test_defect": 109,
+    "fit_seconds": 110.75080990791321,
+    "bank": 20000,
+    "image_auroc": 0.9948145193458316,
+    "pixel_auroc": 0.9895815181855464,
+    "threshold": 0.3515174090862274,
+    "escape": 0.07272727272727272,
+    "false_reject": 0.0,
+    "robustness": {
+      "no change": 0.0,
+      "10% darker": 0.0,
+      "20% darker": 0.0,
+      "20% brighter": 0.9166666666666666,
+      "slight blur": 1.0,
+      "strong blur": 1.0,
+      "rotated 5 degrees": 1.0
+    },
+    "light_extra_false_reject": 0.0,
+    "latency_ms": 61.31460447795689,
+    "model_hash": "a5a6318ba8845a95"
+  },
+  {
+    "product": "mvtec/pill",
+    "train_images": 267,
+    "test_good": 26,
+    "test_defect": 141,
+    "fit_seconds": 120.40131711959839,
+    "bank": 20000,
+    "image_auroc": 0.9489907255864702,
+    "pixel_auroc": 0.9833909472433242,
+    "threshold": 0.44447192549705505,
+    "escape": 0.028169014084507043,
+    "false_reject": 0.38461538461538464,
+    "robustness": {
+      "no change": 0.38461538461538464,
+      "10% darker": 0.3076923076923077,
+      "20% darker": 0.6153846153846154,
+      "20% brighter": 0.8461538461538461,
+      "slight blur": 0.9230769230769231,
+      "strong blur": 1.0,
+      "rotated 5 degrees": 0.6923076923076923
+    },
+    "light_extra_false_reject": 0.0,
+    "latency_ms": 61.210603918880224,
+    "model_hash": "b8496696a1a05877"
+  },
+  {
+    "product": "visa/capsules",
+    "train_images": 542,
+    "test_good": 60,
+    "test_defect": 100,
+    "fit_seconds": 183.654776096344,
+    "bank": 20000,
+    "image_auroc": 0.7191666666666666,
+    "pixel_auroc": 0.9732213017535356,
+    "threshold": 0.5651116967201233,
+    "escape": 0.02,
+    "false_reject": 0.9333333333333333,
+    "robustness": {
+      "no change": 0.9333333333333333,
+      "10% darker": 0.9666666666666667,
+      "20% darker": 1.0,
+      "20% brighter": 1.0,
+      "slight blur": 1.0,
+      "strong blur": 1.0,
+      "rotated 5 degrees": 1.0
+    },
+    "light_extra_false_reject": 0.033333333333333326,
+    "latency_ms": 61.86454137787223,
+    "model_hash": "39bcb70a9b38df7c"
+  }
+]

@@ -1,0 +1,30 @@
+
+== mvtec/bottle ==
+  trained on 209 good images in 109 s; memory bank 20,000 patches
+  image AUROC 1.000, pixel AUROC 0.986
+  threshold 0.557: evaluation half escape 3.1%, false reject 0.0%
+  false rejects of good parts under drift: no change 0%, 10% darker 0%, 20% darker 0%, 20% brighter 0%, slight blur 0%, strong blur 100%, rotated 5 degrees 0%
+  latency 63 ms per image on mps -> 947 parts per minute
+
+== mvtec/capsule ==
+  trained on 219 good images in 111 s; memory bank 20,000 patches
+  image AUROC 0.995, pixel AUROC 0.990
+  threshold 0.352: evaluation half escape 7.3%, false reject 0.0%
+  false rejects of good parts under drift: no change 0%, 10% darker 0%, 20% darker 0%, 20% brighter 92%, slight blur 100%, strong blur 100%, rotated 5 degrees 100%
+  latency 61 ms per image on mps -> 979 parts per minute
+
+== mvtec/pill ==
+  trained on 267 good images in 120 s; memory bank 20,000 patches
+  image AUROC 0.949, pixel AUROC 0.983
+  threshold 0.444: evaluation half escape 2.8%, false reject 38.5%
+  false rejects of good parts under drift: no change 38%, 10% darker 31%, 20% darker 62%, 20% brighter 85%, slight blur 92%, strong blur 100%, rotated 5 degrees 69%
+  latency 61 ms per image on mps -> 980 parts per minute
+
+== visa/capsules ==
+  trained on 542 good images in 184 s; memory bank 20,000 patches
+  image AUROC 0.719, pixel AUROC 0.973
+  threshold 0.565: evaluation half escape 2.0%, false reject 93.3%
+  false rejects of good parts under drift: no change 93%, 10% darker 97%, 20% darker 100%, 20% brighter 100%, slight blur 100%, strong blur 100%, rotated 5 degrees 100%
+  latency 62 ms per image on mps -> 970 parts per minute
+
+Wrote /Volumes/Tamal-T7/Portfolio-Projects/packaging-anomaly-inspection/report/REPORT.md and docs/validation/execution-record.md
